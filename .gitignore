@@ -1,0 +1,16 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+
+# Duplicate / draft / archive files
+code-PIEAS-OBAID-AHMED/
+*.zip
+report.docx
+report_short.docx
+ai_disclosure.docx
+Guide-Lines.txt
